@@ -1,0 +1,2 @@
+Dữ liệu thử nghiệm bảo mật trên cloud.
+Nội dung này sẽ được mã hóa AES và kiểm tra SHA-256.
